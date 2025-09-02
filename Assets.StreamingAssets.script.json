@@ -1,0 +1,22 @@
+{
+  "scenes": [
+    {
+      "location": "CityStreet",
+      "characters": ["John", "Sarah"],
+      "dialogue": "Hey Sarah, did you hear about the Carnival tonight?",
+      "minDuration": 5
+    },
+    {
+      "location": "LivingRoom",
+      "characters": ["Mom", "Sarah"],
+      "dialogue": "Sarah, dinner is ready!",
+      "minDuration": 5
+    },
+    {
+      "location": "Forest",
+      "characters": ["John", "Villain"],
+      "dialogue": "John, you shouldn't have come here...",
+      "minDuration": 6
+    }
+  ]
+}
